@@ -1,7 +1,17 @@
+---
+const datos = [
+  ["Equipo", "Angie, Sabrina, Mauricio, Fatima, Mateo y Kiara"],
+];
+---
 <section class="escena portada" id="inicio" aria-labelledby="t-inicio" data-hilo="76,62 60,84 34,74 24,88 24,100">
   <div class="portada__texto">
     <h1 id="t-inicio">Spool</h1>
     <p class="lead">De residuo a producto 3D. Reciclamos plástico en Lima y lo convertimos en filamento, en objetos y otra vez en materia prima.</p>
+    <dl class="datos">
+      {datos.map(([campo, valor]) => (
+        <div><dt>{campo}</dt><dd>{valor}</dd></div>
+      ))}
+    </dl>
     <a class="boton" href="#problema">Ver cómo funciona</a>
   </div>
   <svg class="portada__bobina" viewBox="0 0 600 600" aria-hidden="true"><use href="#bobina"/></svg>

@@ -91,6 +91,7 @@ svg { display: block; }
 .portada__texto { max-width: 64vw; z-index: 2; }
 .portada h1 { font-size: var(--t-gigante); font-weight: 800; line-height: .82; letter-spacing: -.055em; }
 .portada .lead { margin: 5vh 0 4vh; max-width: 25em; }
+.portada .datos { margin-bottom: 4vh; }
 .portada > .portada__bobina { position: absolute; right: calc(min(62vw, 100vh) * -.3); top: 50%; width: min(62vw, 100vh); margin-top: calc(min(62vw, 100vh) * -.5); z-index: 1; }
 .portada > .hilo-svg { z-index: 0; }
 
