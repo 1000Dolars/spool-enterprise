@@ -14,7 +14,7 @@ Astro + Tailwind + GSAP. Al compilar sale **un solo archivo**: `dist/index.html`
 3. Avanza con flecha abajo, flecha derecha, AvPág, Espacio o un clicker. Retrocede con las contrarias. Inicio y Fin van a los extremos. La rueda del mouse también funciona.
 
 ## Antes de exponer
-- Completa equipo, institución y contacto al inicio de `src/components/Cierre.astro`. Luego `npm run build`.
+- Si cambia el equipo, edítalo al inicio de `src/components/Cierre.astro`. Luego `npm run build`.
 - Confirma cifras y leyes en sus fuentes oficiales. Se contrastaron en buscadores, no en el texto completo.
 - Ensaya en la laptop del colegio con el proyector.
 
