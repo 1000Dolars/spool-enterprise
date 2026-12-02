@@ -1,0 +1,24 @@
+---
+import "../styles/global.css";
+---
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spool Enterprise</title>
+  <meta name="description" content="Reciclaje circular de plástico en Lima: de residuo a producto impreso en 3D.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230e1f1a'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ff5a1f'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23edf1f2'/%3E%3C/svg%3E">
+  <script is:inline>
+    document.documentElement.classList.add("js");
+    // Si el navegador no puede ejecutar el script principal, se muestra todo como documento.
+    setTimeout(() => { if (!window.__spoolListo) document.documentElement.classList.remove("js"); }, 3000);
+  </script>
+</head>
+<body>
+  <slot />
+  <script>
+    import "../scripts/presentacion.js";
+  </script>
+</body>
+</html>

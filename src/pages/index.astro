@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import Dibujos from "../components/Dibujos.astro";
+import Portada from "../components/Portada.astro";
+import Problema from "../components/Problema.astro";
+import Propuesta from "../components/Propuesta.astro";
+import Proceso from "../components/Proceso.astro";
+import Retorno from "../components/Retorno.astro";
+import Marco from "../components/Marco.astro";
+import Mercado from "../components/Mercado.astro";
+import Sustento from "../components/Sustento.astro";
+import Cierre from "../components/Cierre.astro";
+---
+<Base>
+  <Dibujos />
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+  <main id="contenido">
+    <Portada />
+    <Problema />
+    <Propuesta />
+    <Proceso />
+    <Retorno />
+    <Marco />
+    <Mercado />
+    <Sustento />
+    <Cierre />
+  </main>
+  <div class="progreso fixed inset-x-0 bottom-0 z-20 h-1.5 pointer-events-none mix-blend-difference" aria-hidden="true">
+    <span class="block h-full origin-left bg-white"></span>
+  </div>
+</Base>

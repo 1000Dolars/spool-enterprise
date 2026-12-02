@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spool Enterprise</title>
+  <meta name="description" content="Reciclaje circular de plástico en Lima: de residuo a producto impreso en 3D.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230e1f1a'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ff5a1f'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23edf1f2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- Dibujos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="botella" viewBox="0 0 60 140">
+      <path d="M22 0h16v10H22zM23 13h14v14c0 9 15 15 15 33v70a10 10 0 0 1-10 10H18a10 10 0 0 1-10-10V60c0-18 15-24 15-33z"/>
+    </symbol>
+    <symbol id="bidon" viewBox="0 0 100 140">
+      <path fill-rule="evenodd" d="M30 0h22v12H30zM28 16h30c26 0 36 16 36 38v74a12 12 0 0 1-12 12H18a12 12 0 0 1-12-12V56c0-22 22-20 22-40zM62 34v34h16V52c0-12-6-18-16-18z"/>
+    </symbol>
+    <symbol id="vaso" viewBox="0 0 80 140">
+      <path d="M2 20h76v12H2zM8 36h64l-8 96a9 9 0 0 1-9 8H25a9 9 0 0 1-9-8z"/>
+    </symbol>
+    <symbol id="tapa" viewBox="0 0 100 140">
+      <path d="M8 52a8 8 0 0 1 8-8h68a8 8 0 0 1 8 8v42H8zM8 98h84v14H8z"/>
+    </symbol>
+    <symbol id="florero" viewBox="0 0 120 160">
+      <path d="M36 0h48c0 24 34 46 34 92 0 34-14 56-30 68H32C16 148 2 126 2 92 2 46 36 24 36 0z"/>
+    </symbol>
+    <symbol id="bobina" viewBox="0 0 600 600">
+      <circle cx="300" cy="300" r="298" fill="var(--tinta)"/>
+      <circle cx="300" cy="300" r="244" fill="var(--hilo)"/>
+      <g fill="none" stroke="#d9430d" stroke-width="5">
+        <circle cx="300" cy="300" r="230"/><circle cx="300" cy="300" r="214"/><circle cx="300" cy="300" r="198"/>
+        <circle cx="300" cy="300" r="182"/><circle cx="300" cy="300" r="166"/><circle cx="300" cy="300" r="150"/>
+      </g>
+      <circle cx="300" cy="300" r="134" fill="var(--tinta)"/>
+      <g fill="var(--fondo)">
+        <circle cx="300" cy="300" r="56"/>
+        <circle cx="300" cy="206" r="17"/><circle cx="381" cy="253" r="17"/><circle cx="381" cy="347" r="17"/>
+        <circle cx="300" cy="394" r="17"/><circle cx="219" cy="347" r="17"/><circle cx="219" cy="253" r="17"/>
+      </g>
+      <g fill="var(--tinta)"><path d="M292 244h16v16h-16zM292 340h16v16h-16z"/></g>
+      <g fill="var(--fondo)"><circle cx="300" cy="28" r="9"/><circle cx="572" cy="300" r="9"/><circle cx="300" cy="572" r="9"/><circle cx="28" cy="300" r="9"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<main id="contenido">
+
+  <!-- 1. Portada -->
+  <section class="escena portada" id="inicio" aria-labelledby="t-inicio" data-hilo="76,62 60,84 34,74 24,88 24,100">
+    <div class="portada__texto">
+      <h1 id="t-inicio">Spool<br>Enterprise</h1>
+      <p class="lead">De residuo a producto 3D. Reciclamos plástico en Lima y lo convertimos en filamento, en objetos y otra vez en materia prima.</p>
+      <a class="boton" href="#problema">Ver cómo funciona</a>
+    </div>
+    <svg class="portada__bobina" viewBox="0 0 600 600" aria-hidden="true"><use href="#bobina"/></svg>
+  </section>
+
+  <!-- 2. Problema -->
+  <section class="escena problema" id="problema" aria-labelledby="t-problema" data-hilo="24,0 24,5 48,5 48,95 80,95 80,100">
+    <div class="problema__texto">
+      <h2 id="t-problema">De cada 100 kilos, solo se reciclan 9</h2>
+      <p class="lead" data-entra>El Perú genera más de un millón de toneladas de residuos plásticos al año. Casi todo termina fuera del ciclo.</p>
+      <p class="fuente" data-entra>Cifras del MINAM, recogidas por Expreso al presentarse la hoja de ruta sobre plásticos al 2040.</p>
+    </div>
+    <div class="problema__campo" id="campo" role="img" aria-label="Cien envases de plástico; nueve están coloreados en naranja."></div>
+  </section>
+
+  <!-- 3. Propuesta -->
+  <section class="escena propuesta" id="propuesta" aria-labelledby="t-propuesta" data-hilo="80,0 80,16 90,24 90,66 70,80 40,82 40,100">
+    <h2 id="t-propuesta" data-palabras>Cada producto usado vuelve a ser materia prima</h2>
+    <p class="lead" data-entra>Recolectamos plástico, lo transformamos en pellets y filamento, imprimimos productos en 3D y los recibimos de vuelta cuando se desgastan.</p>
+  </section>
+
+  <!-- 4. Proceso -->
+  <section class="escena proceso" id="proceso" aria-labelledby="t-proceso">
+    <h2 id="t-proceso">Ocho pasos, un solo hilo</h2>
+    <ol class="pasos">
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <path class="tinta" d="M190 150c-70 50-110 120-96 200 8 40 40 54 90 54h170c50 0 82-14 90-54 14-80-26-150-96-200z"/>
+          <path class="hilo" d="M176 128h184l-18 34H194z"/>
+          <g class="pet"><use href="#botella" x="196" y="10" width="54" height="126"/><use href="#botella" x="292" y="18" width="50" height="118" transform="rotate(14 317 77)"/></g>
+          <use class="pp" href="#vaso" x="244" y="20" width="56" height="112"/>
+          <use class="pet" href="#botella" x="486" y="300" width="46" height="104"/>
+          <use class="hdpe" href="#bidon" x="546" y="292" width="80" height="112"/>
+          <path class="fondo" d="M268 238l46 78h-92zM268 262l-24 42h48z" fill-rule="evenodd"/>
+        </svg>
+        <div class="paso__texto">
+          <h3>Recolección</h3>
+          <p>Personas en situación vulnerable recogen plástico en Lima, formalizadas como recicladoras según la Ley 29419.</p>
+        </div>
+      </li>
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <path class="tinta" d="M160 250h320l36 154H124z"/>
+          <rect class="tinta" x="90" y="218" width="460" height="22" rx="6"/>
+          <circle class="fondo" cx="320" cy="328" r="62"/>
+          <path class="hilo" d="M314 328l34-46 8 6-28 46z"/><circle class="tinta" cx="320" cy="328" r="10"/>
+          <rect class="pet" x="150" y="90" width="160" height="128" rx="8"/><rect class="pp" x="330" y="112" width="160" height="106" rx="8"/>
+          <path class="tinta" d="M196 90h14v128h-14zM250 90h14v128h-14zM376 112h14v106h-14zM430 112h14v106h-14z"/>
+        </svg>
+        <div class="paso__texto">
+          <h3>Acopio y pesaje</h3>
+          <p>En un punto de acopio distrital se pesa, se registra por lote y se paga según el peso.</p>
+        </div>
+      </li>
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <use class="pet" href="#botella" x="72" y="100" width="62" height="146"/>
+          <use class="hdpe" href="#bidon" x="216" y="106" width="100" height="140"/>
+          <use class="pp" href="#vaso" x="386" y="110" width="78" height="136"/>
+          <path class="tinta" d="M24 226h160l-14 178H38zM188 226h160l-14 178H202zM352 226h160l-14 178H366z"/>
+          <g class="rotulo"><text x="104" y="330">PET</text><text x="268" y="330">HDPE</text><text x="432" y="330">PP</text></g>
+          <path class="gris" d="M540 340h84v26h-84z"/><path class="gris" d="M552 378h60v26h-60z"/>
+          <text class="rotulo rotulo--fuera" x="582" y="320">PVC</text>
+          <path class="hilo" d="M546 288l10-10 64 64-10 10z"/>
+        </svg>
+        <div class="paso__texto">
+          <h3>Clasificación</h3>
+          <p>Se separa por tipo de resina: PET, HDPE y PP. El PVC se descarta.</p>
+        </div>
+      </li>
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <path class="tinta" d="M70 130h500v274H70z"/>
+          <path class="agua" d="M90 176h460v208H90z"/>
+          <use class="fondo" href="#botella" x="150" y="206" width="66" height="154" transform="rotate(-24 183 283)"/>
+          <use class="fondo" href="#bidon" x="286" y="214" width="100" height="140" transform="rotate(12 336 284)"/>
+          <use class="fondo" href="#vaso" x="444" y="218" width="76" height="132" transform="rotate(-8 482 284)"/>
+          <g class="fondo burbujas"><circle cx="130" cy="230" r="9"/><circle cx="258" cy="220" r="13"/><circle cx="270" cy="350" r="8"/><circle cx="414" cy="240" r="10"/><circle cx="426" cy="352" r="14"/><circle cx="532" cy="350" r="8"/></g>
+          <path class="tinta" d="M300 20h90v22h-58v36h-32z"/><path class="agua" d="M304 88h24v88h-24z"/>
+        </svg>
+        <div class="paso__texto">
+          <h3>Limpieza</h3>
+          <p>Lavado, retiro de etiquetas y secado. Un plástico sucio o húmedo baja la calidad.</p>
+        </div>
+      </li>
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <use class="pet" href="#botella" x="262" y="0" width="52" height="120" transform="rotate(16 288 60)"/>
+          <use class="hdpe" href="#bidon" x="326" y="6" width="78" height="110" transform="rotate(-10 365 60)"/>
+          <path class="tinta" d="M170 92h300l-64 96v74H234v-74z"/>
+          <g class="cuchilla"><path class="hilo" d="M276 168l12 24 26-6-6 26 24 12-24 12 6 26-26-6-12 24-12-24-26 6 6-26-24-12 24-12-6-26 26 6z"/><path class="hilo" d="M364 168l12 24 26-6-6 26 24 12-24 12 6 26-26-6-12 24-12-24-26 6 6-26-24-12 24-12-6-26 26 6z"/></g>
+          <g class="pet hojuelas"><path d="M250 300l24-8 6 20-22 8zM330 290l22 6-8 18-20-4zM384 316l22-10 8 18-20 12zM286 340l26-6 2 18-24 6zM350 356l20-10 14 16-20 10zM220 366l24-4 4 18-24 6z"/></g>
+          <g class="hdpe hojuelas"><path d="M296 286l18 10-10 16-18-8zM238 330l20 2-2 20-20-4zM410 352l20 2-4 20-20-4zM316 372l22-4 4 20-24 4zM270 378l18 6-6 16-18-4z"/></g>
+        </svg>
+        <div class="paso__texto">
+          <h3>Triturado</h3>
+          <p>Se muele en hojuelas pequeñas para poder fundirlo de forma pareja.</p>
+        </div>
+      </li>
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <path class="tinta" d="M40 60h140l-34 88H74z"/>
+          <g class="pet"><circle cx="84" cy="48" r="9"/><circle cx="108" cy="42" r="9"/><circle cx="132" cy="48" r="9"/><circle cx="96" cy="28" r="9"/><circle cx="121" cy="25" r="9"/></g>
+          <rect class="tinta" x="40" y="148" width="340" height="96" rx="10"/>
+          <path class="hilo tornillo" d="M60 176h30l20 40H80zM116 176h30l20 40h-30zM172 176h30l20 40h-30zM228 176h30l20 40h-30zM284 176h30l20 40h-30z"/>
+          <path class="tinta" d="M380 170l46 16v20l-46 16z"/><path class="tinta" d="M70 244h28v160H70zM322 244h28v160h-28z"/>
+          <path class="trazo" d="M426 196C500 196 440 330 516 330"/>
+          <svg x="452" y="216" width="180" height="180" viewBox="0 0 600 600"><use href="#bobina"/></svg>
+          <g class="hilo"><rect x="150" y="386" width="18" height="18" rx="4"/><rect x="176" y="386" width="18" height="18" rx="4"/><rect x="202" y="386" width="18" height="18" rx="4"/><rect x="228" y="386" width="18" height="18" rx="4"/><rect x="163" y="364" width="18" height="18" rx="4"/><rect x="190" y="364" width="18" height="18" rx="4"/><rect x="216" y="364" width="18" height="18" rx="4"/></g>
+        </svg>
+        <div class="paso__texto">
+          <h3>Pellets y filamento</h3>
+          <p>Las hojuelas se funden en una extrusora y salen pellets. Si hace falta, se estiran a filamento.</p>
+        </div>
+      </li>
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <path class="trazo trazo--grueso" d="M0 250h640"/>
+          <path class="tinta" d="M90 60h480v50H90zM150 110h58v118h-58zM240 110h58v118h-58z"/>
+          <path class="tinta" d="M150 272h58v76h-58zM240 272h58v76h-58z"/>
+          <rect class="tinta" x="150" y="348" width="148" height="30"/>
+          <rect class="fondo" x="350" y="72" width="180" height="26" rx="4"/>
+          <path class="hilo" d="M368 76h6v18h-6zM388 82h6v12h-6zM408 82h6v12h-6zM428 76h6v18h-6zM448 82h6v12h-6zM468 82h6v12h-6zM488 76h6v18h-6z"/>
+          <circle class="tinta" cx="480" cy="318" r="66"/><path class="fondo" d="M448 318l12-12 14 14 30-32 12 12-42 44z"/>
+        </svg>
+        <div class="paso__texto">
+          <h3>Calidad premium</h3>
+          <p>En cada lote se revisa grosor, humedad y resistencia. Lo que falla vuelve a triturarse.</p>
+        </div>
+      </li>
+
+      <li class="paso">
+        <svg class="paso__dibujo" viewBox="0 0 640 440" aria-hidden="true">
+          <rect class="suelo" x="0" y="404" width="640" height="12"/>
+          <path class="tinta" d="M90 20h460v30H90zM90 20h30v384H90zM520 20h30v384h-30z"/><rect class="tinta" x="90" y="374" width="460" height="30"/>
+          <rect class="tinta" x="120" y="112" width="400" height="14"/>
+          <path class="tinta" d="M280 92h80v56l-28 26h-24l-28-26z"/>
+          <clipPath id="recorte-florero"><rect class="capas" x="200" y="178" width="240" height="196"/></clipPath>
+          <g clip-path="url(#recorte-florero)"><use class="hilo" href="#florero" x="236" y="150" width="168" height="224"/>
+          <path class="capa" d="M200 196h240M200 214h240M200 232h240M200 250h240M200 268h240M200 286h240M200 304h240M200 322h240M200 340h240M200 358h240"/></g>
+        </svg>
+        <div class="paso__texto">
+          <h3>Impresión 3D y venta</h3>
+          <p>Se imprimen productos en 3D y se venden a negocios de Lima.</p>
+        </div>
+      </li>
+    </ol>
+    <nav class="carril" aria-label="Pasos del proceso"></nav>
+  </section>
+
+  <!-- 5. Retorno -->
+  <section class="escena retorno" id="retorno" aria-labelledby="t-retorno">
+    <div class="retorno__texto">
+      <h2 id="t-retorno">El final es el inicio</h2>
+      <p class="lead" data-entra>El producto desgastado vuelve, se tritura y entra otra vez al ciclo.</p>
+    </div>
+    <svg class="ciclo" viewBox="0 0 800 800" role="img" aria-label="Ciclo: residuo, pellet, filamento, producto y de vuelta a residuo.">
+      <circle class="ciclo__base" cx="400" cy="400" r="270"/>
+      <path class="ciclo__hilo" d="M400 130a270 270 0 1 1-.1 0"/>
+      <g class="nodo"><circle cx="400" cy="130" r="74"/><use class="pet" href="#botella" x="373" y="74" width="54" height="112"/></g>
+      <g class="nodo"><circle cx="670" cy="400" r="74"/><g class="pet"><circle cx="645" cy="384" r="14"/><circle cx="679" cy="376" r="14"/><circle cx="699" cy="408" r="14"/><circle cx="663" cy="416" r="14"/><circle cx="685" cy="438" r="10"/></g></g>
+      <g class="nodo"><circle cx="400" cy="670" r="74"/><svg x="345" y="615" width="110" height="110" viewBox="0 0 600 600"><use href="#bobina"/></svg></g>
+      <g class="nodo"><circle cx="130" cy="400" r="74"/><use class="hilo" href="#florero" x="94" y="352" width="72" height="96"/></g>
+      <g class="ciclo__rotulos"><text x="400" y="36">Residuo</text><text x="670" y="516">Pellet</text><text x="400" y="782">Filamento</text><text x="130" y="516">Producto</text></g>
+    </svg>
+  </section>
+
+  <!-- 6. Marco y escala -->
+  <section class="escena marco" id="marco" aria-labelledby="t-marco" data-hilo="50,0 50,7 97,7 97,52 82,60 82,100">
+    <h2 id="t-marco">El marco para hacerlo ya existe</h2>
+    <dl class="leyes">
+      <div data-entra><dt>Ley 29419</dt><dd>Reconoce y formaliza el trabajo de los recicladores, desde 2009.</dd></div>
+      <div data-entra><dt>Ley 30884</dt><dd>Exige 15 % de PET reciclado postconsumo en las botellas.</dd></div>
+      <div data-entra><dt>Ruta 2040</dt><dd>Hoja de ruta que lidera el MINAM para reducir la contaminación por plásticos. No es una ley.</dd></div>
+    </dl>
+    <p class="fuente marco__fuente">Fuentes: Ley 29419 y DS 005-2010-MINAM; Ley 30884 (SINIA); Hoja de Ruta de Acción al 2040 (MINAM).</p>
+    <div class="cerros">
+      <svg viewBox="0 0 1600 360" preserveAspectRatio="none" aria-hidden="true">
+        <path class="cerro cerro--3" d="M0 360V190L180 90l160 110L560 40l240 170 190-130 220 150 190-110 200 100v130z"/>
+        <path class="cerro cerro--2" d="M0 360V250l220-80 230 110 250-130 260 130 240-90 400 110v60z"/>
+        <path class="cerro cerro--1" d="M0 360v-60l300-60 340 70 360-80 600 80v50z"/>
+      </svg>
+      <div class="cerros__texto" data-entra>
+        <h3>Si el negocio escala</h3>
+        <p>Iremos a los cerros llenos de basura a recoger plástico, coordinando con la municipalidad y el MINAM.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Marketing -->
+  <section class="escena mercado" id="marketing" aria-labelledby="t-marketing">
+    <h2 id="t-marketing">Dos formas de vender</h2>
+    <div class="mercado__campos">
+      <article class="campo campo--empresa">
+        <div class="campo__texto">
+          <h3>A empresas</h3>
+          <p>Productos impresos en 3D para negocios de Lima.</p>
+          <ul><li data-entra>Muestra gratis para probar la calidad</li><li data-entra>Informe de kg reciclados para sus reportes ambientales</li><li data-entra>Cotización en soles</li></ul>
+        </div>
+        <svg class="campo__dibujo" viewBox="0 0 300 340" aria-hidden="true">
+          <path class="tinta" d="M20 150h260v180H20z"/><path class="fondo" d="M20 150h260l-30-50H50z"/><path class="hilo" d="M130 100h40v110h-40z"/>
+          <use class="hilo" href="#florero" x="60" y="6" width="66" height="94"/><use class="pp" href="#vaso" x="190" y="-6" width="52" height="106"/>
+        </svg>
+      </article>
+      <article class="campo campo--persona">
+        <div class="campo__texto">
+          <h3>A usuario final</h3>
+          <p>Cada pieza cuenta de qué plástico salió.</p>
+          <ul><li data-entra>Redes sociales y ecoferias de Lima</li><li data-entra>Pago con Yape o Plin, precios en soles</li><li data-entra>Etiqueta o QR con el origen</li></ul>
+        </div>
+        <svg class="campo__dibujo" viewBox="0 0 300 340" aria-hidden="true">
+          <use class="tinta" href="#florero" x="40" y="40" width="220" height="294"/>
+          <path class="trazo-tinta" d="M180 96c40-10 60 10 60 44"/>
+          <path class="fondo" d="M196 140h88v140h-88z"/><circle class="tinta" cx="240" cy="158" r="7"/>
+          <path class="hilo" d="M212 182h56v12h-56zM212 204h40v12h-40zM212 226h56v12h-56zM212 248h28v12h-28z"/>
+        </svg>
+      </article>
+    </div>
+  </section>
+
+  <!-- 8. Sustentabilidad -->
+  <section class="escena sustento" id="sustentabilidad" aria-labelledby="t-sustento" data-hilo="18,0 18,4 52,4 52,60 60,97 50,100">
+    <div class="sustento__energia">
+      <h2 id="t-sustento">Energía limpia, material recuperado</h2>
+      <p class="lead" data-entra>Usaremos energía renovable al fabricar el pellet y el filamento: paneles solares, tras revisar las normas de generación distribuida, o contratando energía de origen renovable.</p>
+      <svg class="paneles" viewBox="0 0 700 300" aria-hidden="true">
+        <circle class="hdpe sol" cx="560" cy="100" r="84"/>
+        <g class="panel"><path class="tinta" d="M70 90h260l60 170H0z"/><path class="panel__celda" d="M84 104h70l-12 66H58zM168 104h70l10 66H156zM252 104h66l26 66h-82zM54 184h86l-10 62H26zM154 184h96l8 62H144zM264 184h86l22 62H272z"/></g>
+        <g class="panel"><path class="tinta" d="M420 170h170l50 90H380z"/><path class="panel__celda" d="M432 182h70l-8 66h-90zM516 182h66l36 66h-100z"/></g>
+        <path class="tinta" d="M0 280h700v14H0z"/>
+      </svg>
+    </div>
+    <div class="sustento__mide">
+      <h3>Todo lo que se vende saldrá de plástico recuperado. Mediremos:</h3>
+      <ul class="medidas"><li data-entra>kg reciclados</li><li data-entra>kWh renovables</li><li data-entra>empleos creados</li></ul>
+      <p data-entra>Alineado con la hoja de ruta al 2040 del MINAM.</p>
+    </div>
+  </section>
+
+  <!-- 9. Cierre. Reemplaza cada «POR COMPLETAR» con tus datos. -->
+  <section class="escena cierre" id="cierre" aria-labelledby="t-cierre" data-hilo="50,0 50,10 88,18 94,48 78,52">
+    <div class="cierre__texto">
+      <h2 id="t-cierre">Que el plástico vuelva</h2>
+      <p class="lead" data-entra>Gracias. Spool Enterprise, Lima, Perú.</p>
+      <dl class="datos" data-entra>
+        <div><dt>Equipo</dt><dd><mark>POR COMPLETAR</mark></dd></div>
+        <div><dt>Institución o curso</dt><dd><mark>POR COMPLETAR</mark></dd></div>
+        <div><dt>Contacto</dt><dd><mark>POR COMPLETAR</mark></dd></div>
+      </dl>
+    </div>
+    <svg class="cierre__bobina" viewBox="0 0 600 600" aria-hidden="true"><use href="#bobina"/></svg>
+  </section>
+</main>
+
+<div class="progreso" aria-hidden="true"><span></span></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
