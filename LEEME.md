@@ -1,4 +1,4 @@
-# Spool Enterprise: presentación
+# Spool: presentación
 
 Astro + Tailwind + GSAP. Al compilar sale **un solo archivo**: `dist/index.html`.
 
